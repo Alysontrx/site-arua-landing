@@ -1,0 +1,6 @@
+[
+    {"name": "Barbeiro Teste Aruja 1", "email": "barbeiro1.aruja@teste.com", "password": "123456", "role": "BARBER", "branchId": "aruja-id", "commissionRate": 50},
+    {"name": "Barbeiro Teste Aruja 2", "email": "barbeiro2.aruja@teste.com", "password": "123456", "role": "BARBER", "branchId": "aruja-id", "commissionRate": 50},
+    {"name": "Barbeiro Teste Mogi 1", "email": "barbeiro1.mogi@teste.com", "password": "123456", "role": "BARBER", "branchId": "mogi-id", "commissionRate": 50},
+    {"name": "Barbeiro Teste Mogi 2", "email": "barbeiro2.mogi@teste.com", "password": "123456", "role": "BARBER", "branchId": "mogi-id", "commissionRate": 50}
+]

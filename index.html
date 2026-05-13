@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARUA - Barbearia Premium</title>
+    <meta name="description"
+        content="Barbearia premium com duas unidades. Serviços de excelência e produtos exclusivos.">
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    <link rel="stylesheet" href="style.css?v=1715456789">
+</head>
+
+<body>
+    <header>
+        <nav class="main-nav">
+            <div class="logo">
+                <img src="assets/logo.png" alt="Barbearia Aruã">
+            </div>
+            
+            <ul id="nav-links" class="nav-links">
+                <li><a href="#services">Serviços</a></li>
+                <li><a href="#products">Produtos</a></li>
+                <li><a href="#about-us">Sobre Nós</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#about">Unidade</a></li>
+            </ul>
+
+            <div class="header-controls">
+                <div class="custom-select" id="unit-selector-custom">
+                    <div class="select-trigger">
+                        <span id="current-unit">Carregando...</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="m6 9 6 6 6-6" />
+                        </svg>
+                    </div>
+                    <div class="select-options" id="custom-options"></div>
+                </div>
+                
+                <button id="menu-toggle" class="menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content animate-fade">
+                    <span class="accent-font"
+                        style="color: var(--accent); font-weight: 600; text-transform: uppercase; letter-spacing: 0.3em; font-size: 0.8rem; display: block; margin-bottom: 1rem;">Excelência
+                        em Barbearia</span>
+                    <h1>Sua melhor <span>versão</span><br>começa aqui.</h1>
+                    <p>Experiência premium com atendimento artesanal e os melhores produtos do mercado.</p>
+                    <div class="hero-btns" style="display: flex; gap: 1rem;">
+                        <a href="#booking" class="btn btn-booking">Reservar Horário</a>
+                        <a href="#services" class="btn"
+                            style="background: transparent; border: 1px solid var(--border); color: var(--text);">Ver
+                            Serviços</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about-us" class="container reveal">
+            <div class="about-grid">
+                <div>
+                    <div class="section-title" style="text-align: left;">
+                        <span class="accent-font"
+                            style="color: var(--accent); font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.2em;">Desde
+                            1960</span>
+                        <h2 style="margin: 0;">De Barbearia Aruã</h2>
+                        <div class="divider" style="margin: 1rem 0;"></div>
+                    </div>
+                    <p style="font-size: 1.1rem; color: var(--text); margin-bottom: 2rem;">
+                        <strong>SOB NOVA DIREÇÃO!</strong> Com o fundador de volta, retornamos com o compromisso de
+                        entregar a melhor experiência.
+                    </p>
+                    <p style="color: var(--text-muted); line-height: 1.8;">
+                        Toalha quente, navalha e cavalheirismo. Um ambiente exclusivo para o público masculino com
+                        atendimento diferenciado, café, recepcionista e marcação de horário por WhatsApp. Uma barbearia
+                        realmente conceito.
+                        <br><br>
+                        Resgatando a clássica elegância das décadas de 60 e 70 com os cuidados modernos.
+                    </p>
+                </div>
+                <div class="about-image-container">
+                    <img src="assets/hero.png" alt="Barbearia Aruã" style="width: 100%; display: block;">
+                    <div class="badge-experience">
+                        <span style="font-size: 2rem; font-weight: 800; display: block; line-height: 1;">60+</span>
+                        <span
+                            style="font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em;">Anos
+                            de Tradição</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="container reveal">
+            <div class="section-title">
+                <span class="accent-font"
+                    style="color: var(--accent); font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.2em;">O
+                    que fazemos</span>
+                <h2>Serviços <span style="color: var(--accent);">Premium</span></h2>
+                <div class="divider"></div>
+            </div>
+            <div id="services-grid" class="services-grid">
+                <!-- Services will be injected here -->
+            </div>
+        </section>
+
+        <section id="products" class="container reveal">
+            <div class="section-title">
+                <span class="accent-font"
+                    style="color: var(--accent); font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.2em;">Para
+                    levar</span>
+                <h2>Produtos Exclusivos</h2>
+                <div class="divider"></div>
+            </div>
+            <div id="products-grid" class="products-grid">
+                <!-- Products will be injected here -->
+            </div>
+        </section>
+        <section id="portfolio" class="container reveal">
+            <div class="section-title">
+                <span class="accent-font"
+                    style="color: var(--accent); font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.2em;">Galeria
+                    de Cortes</span>
+                <h2>Nosso Portfólio</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <img src="assets/p1.jpg" alt="Corte Infantil">
+                    <div class="portfolio-overlay">
+                        <span>Corte Infantil</span>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="assets/p2.jpg" alt="Corte Degradê Lateral">
+                    <div class="portfolio-overlay">
+                        <span>Degradê Lateral</span>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="assets/p3.jpg" alt="Corte Degradê Moicano">
+                    <div class="portfolio-overlay">
+                        <span>Degradê Moicano</span>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="assets/p4.jpg" alt="Corte Texturizado">
+                    <div class="portfolio-overlay">
+                        <span>Corte Texturizado</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" style="position: relative; overflow: hidden;">
+            <div
+                style="position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 100%; height: 100%; background: radial-gradient(circle at center, var(--accent-glow), transparent); opacity: 0.1; filter: blur(100px); pointer-events: none;">
+            </div>
+
+            <div class="container reveal">
+                <div class="section-title">
+                    <span class="accent-font"
+                        style="color: var(--accent); font-size: 0.8rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.3em; display: block; margin-bottom: 1rem;">Onde
+                        estamos</span>
+                    <h2 style="font-family: 'Outfit'; font-size: 3rem;">Nossas <span
+                            style="color: var(--accent);">Unidades</span></h2>
+                    <div class="divider"></div>
+                </div>
+
+                <div id="units-display-grid"
+                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 2.5rem; max-width: 1100px; margin: 0 auto;">
+                    <!-- Unidade 1: Arujá -->
+                    <div class="unit-card-premium"
+                        style="background: var(--surface); border: 1px solid var(--border); padding: 4rem 2rem; border-radius: 40px; text-align: center; position: relative; overflow: hidden; backdrop-filter: blur(20px); transition: var(--transition);">
+                        <div
+                            style="width: 50px; height: 50px; background: var(--accent-glow); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; border: 1px solid var(--accent);">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                        </div>
+                        <h3 style="font-size: 2rem; margin-bottom: 1rem; font-family: 'Outfit';">Arujá</h3>
+                        <p style="color: var(--text-muted); font-size: 1rem; line-height: 1.6; min-height: 3.2em;">Av.
+                            Benedito Manoel dos Santos, 1250<br>Arujá - SP</p>
+                        <div style="margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--border);">
+                            <span
+                                style="color: var(--text-muted); font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.2em; display: block; margin-bottom: 0.5rem;">WhatsApp</span>
+                            <a href="https://wa.me/551125989110" target="_blank"
+                                style="color: var(--accent); font-weight: 800; font-size: 1.2rem; text-decoration: none; font-family: 'Outfit';">(11)
+                                2598-9110</a>
+                        </div>
+                    </div>
+
+                    <!-- Unidade 2: Mogi das Cruzes -->
+                    <div class="unit-card-premium"
+                        style="background: var(--surface); border: 1px solid var(--border); padding: 4rem 2rem; border-radius: 40px; text-align: center; position: relative; overflow: hidden; backdrop-filter: blur(20px); transition: var(--transition);">
+                        <div
+                            style="width: 50px; height: 50px; background: var(--accent-glow); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; border: 1px solid var(--accent);">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                        </div>
+                        <h3 style="font-size: 2rem; margin-bottom: 1rem; font-family: 'Outfit';">Mogi das Cruzes</h3>
+                        <p style="color: var(--text-muted); font-size: 1rem; line-height: 1.6; min-height: 3.2em;">Rua
+                            Olegário Paiva, 350<br>Centro - Mogi das Cruzes</p>
+                        <div style="margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--border);">
+                            <span
+                                style="color: var(--text-muted); font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.2em; display: block; margin-bottom: 0.5rem;">WhatsApp</span>
+                            <a href="https://wa.me/5511945162469" target="_blank"
+                                style="color: var(--accent); font-weight: 800; font-size: 1.2rem; text-decoration: none; font-family: 'Outfit';">(11)
+                                94516-2469</a>
+                            <div style="margin-top: 1rem;">
+                                <a href="https://www.instagram.com/barbearia.arua/" target="_blank"
+                                    class="premium-insta-link">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                        <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                                    </svg>
+                                    <span>@barbearia.arua</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="booking" style="background: var(--bg); position: relative; overflow: hidden;">
+            <!-- Background Glows -->
+            <div
+                style="position: absolute; top: -20%; left: -10%; width: 60%; height: 140%; background: radial-gradient(circle, var(--accent-glow), transparent); opacity: 0.15; filter: blur(80px); pointer-events: none;">
+            </div>
+            <div
+                style="position: absolute; bottom: -20%; right: -10%; width: 60%; height: 140%; background: radial-gradient(circle, var(--accent-glow), transparent); opacity: 0.1; filter: blur(80px); pointer-events: none;">
+            </div>
+
+            <div class="container" style="position: relative; z-index: 1;">
+                <div class="cta-card"
+                    style="background: var(--surface); border: 1px solid var(--border); padding: 5rem 2rem; border-radius: 48px; text-align: center; position: relative; overflow: hidden; backdrop-filter: blur(10px);">
+                    <!-- Subtle pattern or texture -->
+                    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: url('data:image/svg+xml,%3Csvg width=\'20\' height=\'20\' viewBox=\'0 0 20 20\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'%23ffffff\' fill-opacity=\'0.02\' fill-rule=\'evenodd\'%3E%3Ccircle cx=\'3\' cy=\'3\' r=\'1\'/%3E%3C/g%3E%3C/svg%3E'); opacity: 0.5;"></div>
+
+                    <div style="position: relative; z-index: 2;">
+                        <span class="accent-font"
+                            style="color: var(--accent); font-size: 0.9rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.4em; display: block; margin-bottom: 1.5rem; text-shadow: 0 0 20px var(--accent-glow);">Agendamento</span>
+                        <h2
+                            style="font-size: clamp(2rem, 5vw, 4rem); line-height: 1.1; margin-bottom: 2rem; font-family: 'Outfit';">
+                            Pronto para transformar<br><span style="color: var(--accent);">seu visual?</span></h2>
+                        <p
+                            style="color: var(--text-muted); max-width: 500px; margin: 0 auto 3rem; font-size: 1.1rem; line-height: 1.8;">
+                            Garanta seu horário em poucos cliques e experimente o padrão ARUA de excelência no
+                            atendimento.</p>
+
+                        <div style="display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap;">
+                            <a href="#" class="btn btn-booking"
+                                style="padding: 1.5rem 4rem; font-size: 1rem; box-shadow: 0 15px 30px var(--accent-glow);">Agendar
+                                via Sistema</a>
+                            <!-- Optional second button for variety -->
+                            <a href="https://wa.me/551125989110" target="_blank" class="btn" id="dynamic-wpp-btn"
+                                style="background: transparent; border: 1px solid var(--accent); color: var(--accent); padding: 1.5rem 3rem; font-size: 1rem;">Marcar
+                                via WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer style="background: #080808; padding: 6rem 0 2rem; border-top: 1px solid var(--border);">
+        <div class="container">
+            <div
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 4rem; margin-bottom: 4rem;">
+                <!-- Logo & About -->
+                <div style="grid-column: span 1;">
+                    <div class="logo" style="margin-bottom: 1.5rem;">
+                        <img src="assets/logo.png" alt="Barbearia Aruã"
+                            style="height: 80px; width: auto; border-radius: 50%; border: 2px solid var(--accent);">
+                    </div>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.6;">Resgatando a elegância
+                        clássica com o conforto moderno. Desde 1960 entregando excelência.</p>
+                </div>
+
+                <!-- Navigation Links -->
+                <div>
+                    <h4
+                        style="color: var(--accent); font-family: 'Outfit'; margin-bottom: 1.5rem; text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.9rem;">
+                        Navegação</h4>
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="margin-bottom: 0.8rem;"><a href="#services"
+                                style="color: var(--text-muted); text-decoration: none; font-size: 0.9rem; transition: var(--transition);">Serviços</a>
+                        </li>
+                        <li style="margin-bottom: 0.8rem;"><a href="#portfolio"
+                                style="color: var(--text-muted); text-decoration: none; font-size: 0.9rem; transition: var(--transition);">Portfólio</a>
+                        </li>
+                        <li style="margin-bottom: 0.8rem;"><a href="#products"
+                                style="color: var(--text-muted); text-decoration: none; font-size: 0.9rem; transition: var(--transition);">Produtos</a>
+                        </li>
+                        <li style="margin-bottom: 0.8rem;"><a href="#about"
+                                style="color: var(--text-muted); text-decoration: none; font-size: 0.9rem; transition: var(--transition);">Unidades</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Unit 1 Info -->
+                <div>
+                    <h4
+                        style="color: var(--accent); font-family: 'Outfit'; margin-bottom: 1.5rem; text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.9rem;">
+                        Unidade 1 - Arujá</h4>
+                    <p style="color: var(--text-muted); font-size: 0.85rem; line-height: 1.5; margin-bottom: 1rem;">Av.
+                        Benedito Manoel dos Santos, 1250<br>Arujá - SP</p>
+                    <a href="tel:+551125989110"
+                        style="color: var(--text); text-decoration: none; font-weight: 700; font-size: 0.9rem;">(11)
+                        2598-9110</a>
+                </div>
+
+                <!-- Unit 2 Info -->
+                <div>
+                    <h4
+                        style="color: var(--accent); font-family: 'Outfit'; margin-bottom: 1.5rem; text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.9rem;">
+                        Unidade 2 - Mogi</h4>
+                    <p style="color: var(--text-muted); font-size: 0.85rem; line-height: 1.5; margin-bottom: 1rem;">Rua
+                        Olegário Paiva, 350<br>Centro - Mogi das Cruzes</p>
+                    <a href="tel:+5511945162469"
+                        style="color: var(--text); text-decoration: none; font-weight: 700; font-size: 0.9rem; display: block; margin-bottom: 1rem;">(11)
+                        94516-2469</a>
+                    <a href="https://www.instagram.com/barbearia.arua/" target="_blank" class="premium-insta-link">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                            <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                        </svg>
+                        <span>@barbearia.arua</span>
+                    </a>
+                </div>
+            </div>
+
+            <div style="padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.05); text-align: center;">
+                <p style="font-size: 0.75rem; color: var(--text-muted);">&copy; 2026 ARUÃ Barbearia. Todos os direitos
+                    reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Reservation Modal (Multi-step) -->
+    <div id="booking-modal" class="modal">
+        <div class="modal-content" style="max-width: 600px;">
+            <div id="close-modal" class="close-modal">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </div>
+
+            <!-- Progress Bar (6 steps) -->
+            <div id="booking-progress" style="display: flex; gap: 0.5rem; margin-bottom: 2rem;">
+                <div class="progress-step active" data-step="1"></div>
+                <div class="progress-step" data-step="2"></div>
+                <div class="progress-step" data-step="3"></div>
+                <div class="progress-step" data-step="4"></div>
+                <div class="progress-step" data-step="5"></div>
+                <div class="progress-step" data-step="6"></div>
+                <div class="progress-step" data-step="7"></div>
+            </div>
+
+            <!-- Step 1: Professional -->
+            <div class="step active" data-step="1">
+                <h2 style="margin-bottom: 1.5rem;">Escolha o Profissional</h2>
+                <div id="professional-list" class="selection-grid"></div>
+            </div>
+
+            <!-- Step 2: Service -->
+            <div class="step" data-step="2">
+                <h2 style="margin-bottom: 1.5rem;">Selecione o Serviço</h2>
+                <div id="booking-service-list" class="selection-grid"></div>
+            </div>
+
+            <!-- Step 3: Date -->
+            <div class="step" data-step="3">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+                    <h2 style="margin: 0;">Escolha a Data</h2>
+                    <div style="display: flex; align-items: center; gap: 1rem;">
+                        <button id="prev-month" class="calendar-nav-btn">&lt;</button>
+                        <div id="calendar-month-year"
+                            style="font-weight: 700; color: var(--accent); font-family: 'Outfit'; min-width: 120px; text-align: center;">
+                        </div>
+                        <button id="next-month" class="calendar-nav-btn">&gt;</button>
+                    </div>
+                </div>
+                <div class="calendar-container">
+                    <div class="calendar-header">
+                        <span>Dom</span><span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span>Sáb</span>
+                    </div>
+                    <div id="calendar-days" class="calendar-days-grid">
+                        <!-- Populated by JS -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 4: Time -->
+            <div class="step" data-step="4">
+                <h2 style="margin-bottom: 1.5rem;">Escolha o Horário</h2>
+                <div id="time-slots" class="time-grid"></div>
+            </div>
+
+            <!-- Step 5: Products -->
+            <div class="step" data-step="5">
+                <h2 style="margin-bottom: 0.5rem;">Deseja adicionar algo?</h2>
+                <p style="color: var(--text-muted); margin-bottom: 1.5rem; font-size: 0.9rem;">Complete sua experiência
+                    com nossos produtos exclusivos.</p>
+                <div id="booking-product-list" class="selection-grid"></div>
+            </div>
+
+            <!-- Step 6: Summary -->
+            <div class="step" data-step="6">
+                <h2 style="margin-bottom: 1.5rem;">Resumo da Reserva</h2>
+                <div id="booking-summary" class="card" style="background: var(--bg); margin-bottom: 2rem;"></div>
+                <div class="form-group">
+                    <label>Seu Nome</label>
+                    <input type="text" id="booking-name" required placeholder="Digite seu nome">
+                </div>
+                <div class="form-group">
+                    <label>Seu Telefone</label>
+                    <input type="tel" id="booking-phone" required placeholder="(11) 99999-9999" maxlength="15">
+                </div>
+                <div class="form-group">
+                    <label>Data de Nascimento</label>
+                    <input type="date" id="booking-birth" required>
+                </div>
+            </div>
+
+            <!-- Step 7: Success -->
+            <div class="step" data-step="7">
+                <div class="booking-confirmed">
+                    <div class="success-check">✓</div>
+                    <h2>Reserva Confirmada!</h2>
+                    <p style="color: var(--text-muted); margin-bottom: 2rem;">Tudo pronto! Enviamos os detalhes para o
+                        seu WhatsApp e estamos te esperando.</p>
+                    <button class="btn" onclick="location.reload()" style="width: 100%;">Fechar</button>
+                </div>
+            </div>
+
+            <!-- Navigation -->
+            <div
+                style="display: flex; justify-content: space-between; margin-top: 2rem; border-top: 1px solid var(--border); padding-top: 1.5rem;">
+                <button id="prev-step" class="btn"
+                    style="background: transparent; border: 1px solid var(--border); color: var(--text); padding: 0.8rem 2rem; display: none;">Voltar</button>
+                <button id="next-step" class="btn" style="padding: 0.8rem 2rem;">Próximo</button>
+                <button id="confirm-booking" class="btn" style="padding: 0.8rem 2rem; display: none;">
+                    <span class="btn-text">Confirmar Reserva</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Unit Selection Overlay for First Time Visitors -->
+    <div id="unit-selection-overlay" class="modal" style="z-index: 2000; background: rgba(0,0,0,0.9); display: none;">
+        <div class="modal-content" style="max-width: 500px; text-align: center; padding: 3rem 2rem;">
+            <div class="logo" style="margin-bottom: 2rem; display: flex; justify-content: center;">
+                <img src="assets/logo.png" alt="Barbearia Aruã" style="height: 80px; width: auto; border-radius: 50%;">
+            </div>
+            <h2 style="margin-bottom: 1rem; font-family: 'Outfit';">Bem-vindo à ARUÃ!</h2>
+            <p style="color: var(--text-muted); margin-bottom: 2rem;">Por favor, selecione a unidade que deseja visitar para vermos os serviços e profissionais disponíveis.</p>
+            <div id="overlay-unit-list" style="display: grid; gap: 1rem;">
+                <!-- Preenchido pelo JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Supabase JS SDK via CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="booking-wizard.js?v=1715456789"></script>
+    <script>
+        // Scroll Header Effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('header-scrolled');
+            } else {
+                header.classList.remove('header-scrolled');
+            }
+        });
+
+        // Backup de segurança: se o main.js falhar, esse script garante que os botões abram o modal
+        document.querySelectorAll('.btn-booking').forEach(btn => {
+            btn.onclick = (e) => {
+                e.preventDefault();
+                const modal = document.getElementById('booking-modal');
+                if (modal) {
+                    modal.classList.add('active');
+                    if (window.goToStep) window.goToStep(1);
+                }
+            };
+        });
+
+        // Mobile Menu Toggle
+        const menuToggle = document.getElementById('menu-toggle');
+        const navLinks = document.getElementById('nav-links');
+        if (menuToggle && navLinks) {
+            menuToggle.addEventListener('click', () => {
+                menuToggle.classList.toggle('active');
+                navLinks.classList.toggle('active');
+            });
+
+            // Close menu when a link is clicked
+            navLinks.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    menuToggle.classList.remove('active');
+                    navLinks.classList.remove('active');
+                });
+            });
+        }
+    </script>
+</body>
+
+</html>
