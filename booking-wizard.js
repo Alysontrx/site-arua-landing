@@ -162,12 +162,14 @@ document.addEventListener('DOMContentLoaded', () => {
         const activeBranch = branches.find(b => b.id === selectedBranchId);
         const wppBtn = getEl('dynamic-wpp-btn');
         if (activeBranch && wppBtn) {
-            // Usa o telefone do banco se existir, senao faz fallback pelo nome da unidade
             let phone = activeBranch.phone;
-            if (!phone) {
-                if (activeBranch.name.toLowerCase().includes('aruj')) phone = '551125989110';
-                else if (activeBranch.name.toLowerCase().includes('mogi')) phone = '5511945162469';
-                else phone = '551125989110'; // fallback geral
+            // Force correct phone numbers based on branch name just in case the DB has the wrong ones
+            if (activeBranch.name.toLowerCase().includes('aruj')) {
+                phone = '551125989110';
+            } else if (activeBranch.name.toLowerCase().includes('mogi')) {
+                phone = '5511945162469';
+            } else if (!phone) {
+                phone = '551125989110'; // fallback geral
             }
             // Remove caracteres nao numericos do telefone
             const cleanPhone = phone.replace(/\D/g, '');
